@@ -12,6 +12,19 @@ A clean, minimalist repository dedicated to tracking my progress, data structure
 
 ---
 
+### 🔥 TUF 45 Days Commit 2027
+
+| TUF Solved | Target |
+| :---: | :---: |
+| **2** | **45 Days** |
+
+| # | Problem | Solution |
+| :---: | :--- | :--- |
+| 1 | Majority Element 1 | [Majority Element 1.java](TUF%2045%20DAYS%20COMMIT%202027/Majority%20Element%201.java) |
+| 2 | Kadane Algorithm | [Kadane Algorithm.java](TUF%2045%20DAYS%20COMMIT%202027/Kadane%20Algorithm.java) |
+
+---
+
 ### 📚 Problem Index
 
 | # | Problem | Difficulty | Category | Solution |
