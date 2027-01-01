@@ -106,6 +106,7 @@ A clean, minimalist repository dedicated to tracking my progress, data structure
 | [0042-trapping-rain-water](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0042-trapping-rain-water) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0268-missing-number) |
 | [0682-baseball-game](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0682-baseball-game) |
@@ -134,6 +135,7 @@ A clean, minimalist repository dedicated to tracking my progress, data structure
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0268-missing-number) |
 ## Sliding Window
@@ -213,11 +215,13 @@ A clean, minimalist repository dedicated to tracking my progress, data structure
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -231,4 +235,12 @@ A clean, minimalist repository dedicated to tracking my progress, data structure
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0876-middle-of-the-linked-list](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/PRIYASH-SINGH/DSA-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
